@@ -27,7 +27,7 @@ The Excel workbook contains four worksheets:
 
 ## Dashboard Preview
 
-![Swiggy Dashboard](Dashboard_Screenshot.png)
+![Swiggy Dashboard](Swiggy%20Analytics%20Dashboard.png)
 
 ## Key Features
 
