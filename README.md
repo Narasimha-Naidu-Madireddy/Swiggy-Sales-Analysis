@@ -48,8 +48,8 @@ The Excel workbook contains four worksheets:
 
 ## Project Files
 
-- `Swiggy_Sales_Analysis_Dashboard.xlsx` – Complete Excel workbook.
-- `Dashboard_Screenshot.png` – Dashboard preview.
+- `Swiggy_Sales_Analysis_Dashboard.xlsx` – Complete Excel workbook containing all worksheets.
+- `Swiggy Analytics Dashboard.png` – Dashboard screenshot for visual preview.
 
 ## Author
 
